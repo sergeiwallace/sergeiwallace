@@ -4,7 +4,7 @@ I'm an AI engineer interested in how we design, coordinate and manage increasing
 
 I develop infrastructure for multi-agent orchestration, persistent memory, context engineering and automated knowledge curation. I'm particularly interested in improving the collective decision-making and engineering judgment of agents, developing self-improving harnesses that adapt as frontier models evolve, and increasing software development throughput while maintaining quality and architectural coherence.
 
-My professional experience includes developing agentic AI platforms for drug discovery, document generation engines and knowledge infrastructure using ontologies, knowledge graphs and retrieval-augmented generation.
+My professional experience includes developing agentic AI harnesses for drug discovery, building knowledge graphs and ontologies for semantic search and retrieval, and applying generative AI to clinical document generation through evaluation-driven engineering loops.
 
 [Website](https://sergeiwallace.com) · [LinkedIn](https://www.linkedin.com/in/sergei-wallace) · [All repositories](https://github.com/orgs/sergeiware/repositories)
 
