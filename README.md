@@ -1,8 +1,17 @@
 # Sergei Wallace
 
-I’m an AI engineer in New York. I run coding agents across several machines and write tools to manage them. I publish them under [sergeiware](https://github.com/sergeiware).
+AI Engineer · NYC  
+Agentic systems, multi-agent orchestration and harness engineering.
 
-One question I keep coming back to is how much to tell an agent up front. Say I add a rule that helps it fix a failing test. Does that same rule get in the way when I ask it to refactor a library? I use [eval-ratchet](https://github.com/sergeiware/eval-ratchet) to try both tasks with and without the rule.
+I build and operate a distributed fleet of AI agents across multiple machines, models and development environments. Much of my open-source work involves developing the underlying infrastructure for agent coordination, communication, memory and execution.
+
+I'm particularly interested in improving the collective decision-making and engineering judgment of autonomous agents. That includes understanding intent, prioritizing competing objectives, reasoning about complex software architectures and reliably following through on long-running work.
+
+I'm also interested in the performance and efficiency of these systems at scale, from context management, token consumption and coordination overhead to resource scheduling, selective testing and CI/CD. A recurring challenge is increasing development throughput while maintaining software quality and architectural coherence.
+
+I'm developing approaches to persistent agent memory, context engineering and automated knowledge curation, alongside modular, self-improving harnesses that can adapt as frontier models become more capable.
+
+I'm also interested in the intersection of distributed systems, organizational design and human-computer interaction. As autonomous agents take on increasingly complex responsibilities, I want to explore how we can organize them effectively and give people better ways to understand, direct and evaluate their collective work.
 
 [Website](https://sergeiwallace.com) · [LinkedIn](https://www.linkedin.com/in/sergei-wallace) · [All repositories](https://github.com/orgs/sergeiware/repositories)
 
