@@ -1,8 +1,5 @@
 # Sergei Wallace
 
-AI Engineer · NYC  
-Agentic systems, multi-agent orchestration and harness engineering.
-
 I'm an AI engineer interested in how we design, coordinate and manage increasingly autonomous systems of AI agents. Much of my open-source work explores how people can direct large fleets of agents through shared goals and priorities while retaining meaningful oversight of their work.
 
 I develop infrastructure for multi-agent orchestration, persistent memory, context engineering and automated knowledge curation. I'm particularly interested in improving the collective decision-making and engineering judgment of agents, developing self-improving harnesses that adapt as frontier models evolve, and increasing software development throughput while maintaining quality and architectural coherence.
