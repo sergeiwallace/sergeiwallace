@@ -1,7 +1,5 @@
 # Sergei Wallace
 
-AI and data engineer in New York. I build agent systems, the harnesses and eval loops around them, and the data infrastructure underneath.
-
 [Website](https://sergeiwallace.com) | [LinkedIn](https://www.linkedin.com/in/sergei-wallace) | [sergeiware GitHub Org](https://github.com/sergeiware)
 
 ## 2026 GitHub Wrapped
