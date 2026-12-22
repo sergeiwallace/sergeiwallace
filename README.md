@@ -6,7 +6,7 @@ I develop infrastructure for multi-agent orchestration, persistent memory, conte
 
 My professional experience includes developing agentic AI harnesses for drug discovery, building knowledge graphs and ontologies for semantic search and retrieval, and applying generative AI to clinical document generation through evaluation-driven engineering loops.
 
-[Website](https://sergeiwallace.com) · [LinkedIn](https://www.linkedin.com/in/sergei-wallace) · [All repositories](https://github.com/orgs/sergeiware/repositories)
+[Website](https://sergeiwallace.com) · [LinkedIn](https://www.linkedin.com/in/sergei-wallace) · [Resume](https://sergeiwallace.com/resume.pdf) · [All repositories](https://github.com/orgs/sergeiware/repositories)
 
 ## Open source
 
